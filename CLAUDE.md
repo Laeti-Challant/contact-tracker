@@ -17,13 +17,13 @@ définies à l'avance dans `docs/tasks.md`.
 
 ## Stack
 
-| Élément | Choix | Version |
-|---|---|---|
-| Langage | Java | 21 (LTS) |
-| Framework | Spring Boot | 4.1.0 |
-| Build | Maven via wrapper `./mvnw` | wrapper versionné, ne jamais exiger un Maven global |
-| Base de données | PostgreSQL | à conteneuriser en phase DevOps |
-| Tests | JUnit 5 + AssertJ | starters de test modulaires de Boot 4 |
+| Élément         | Choix                          | Version                                              |
+| --------------- | ------------------------------ | ---------------------------------------------------- |
+| Langage         | Java                           | 21 (LTS)                                             |
+| Framework       | Spring Boot                    | 4.2.1                                                |
+| Build           | Gradle via wrapper `./gradlew` | wrapper versionné, ne jamais exiger un Gradle global |
+| Base de données | PostgreSQL                     | à conteneuriser en phase DevOps                      |
+| Tests           | JUnit 5 + AssertJ              | starters de test modulaires de Boot 4                |
 
 Spring Boot 4 diffère de Boot 3 sur deux points qui invalident la plupart des tutoriels en ligne :
 `spring-boot-starter-web` s'appelle désormais `spring-boot-starter-webmvc`, et le starter de test
@@ -134,12 +134,12 @@ se reproduit pas.
 
 ## Où vivent les artefacts
 
-| Fichier | Contenu |
-|---|---|
-| `docs/spec-fonctionnelle.md` | Le quoi et le pourquoi. Aucun code |
-| `docs/adr/NNN-titre.md` | Une décision d'architecture, avec les options écartées |
-| `docs/tasks.md` | Les tâches, avec leur critère de « fini » |
-| `CLAUDE.md` | Ce fichier. Les règles permanentes |
+| Fichier                      | Contenu                                                |
+| ---------------------------- | ------------------------------------------------------ |
+| `docs/spec-fonctionnelle.md` | Le quoi et le pourquoi. Aucun code                     |
+| `docs/adr/NNN-titre.md`      | Une décision d'architecture, avec les options écartées |
+| `docs/tasks.md`              | Les tâches, avec leur critère de « fini »              |
+| `CLAUDE.md`                  | Ce fichier. Les règles permanentes                     |
 
 ## Ce que Claude ne doit pas faire
 
@@ -158,6 +158,6 @@ se reproduit pas.
 Une tâche est terminée quand, et seulement quand :
 
 - [ ] Son critère d'acceptation est vérifié par un test automatisé
-- [ ] `./mvnw test` est vert
+- [ ] `./gradlew test` est vert
 - [ ] Laetitia peut expliquer chaque ligne ajoutée
 - [ ] Le commit respecte la convention ci-dessus
