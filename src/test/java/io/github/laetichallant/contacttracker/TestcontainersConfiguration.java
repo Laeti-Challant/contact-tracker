@@ -1,4 +1,4 @@
-package io.github.laetichallant.jobtracker;
+package io.github.laetichallant.contacttracker;
 
 import org.springframework.boot.test.context.TestConfiguration;
 import org.springframework.boot.testcontainers.service.connection.ServiceConnection;

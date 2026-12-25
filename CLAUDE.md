@@ -29,7 +29,7 @@ de l'architecture et relit le code. Claude exécute des tâches bornées, défin
 
 ## Architecture
 
-Architecture en couches, un package par couche sous `io.github.laetichallant.jobtracker` :
+Architecture en couches, un package par couche sous `io.github.laetichallant.contacttracker` :
 
 ```
 controller/   expose le HTTP, ne contient aucune règle métier

@@ -1,4 +1,4 @@
-package io.github.laetichallant.jobtracker;
+package io.github.laetichallant.contacttracker;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
@@ -6,7 +6,7 @@ import org.springframework.context.annotation.Import;
 
 @Import(TestcontainersConfiguration.class)
 @SpringBootTest
-class JobApplicationTrackerApplicationTests {
+class ContactTrackerApplicationTests {
 
 	@Test
 	void contextLoads() {

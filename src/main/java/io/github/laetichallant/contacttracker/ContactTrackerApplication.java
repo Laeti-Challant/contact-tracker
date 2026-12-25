@@ -1,13 +1,13 @@
-package io.github.laetichallant.jobtracker;
+package io.github.laetichallant.contacttracker;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class JobApplicationTrackerApplication {
+public class ContactTrackerApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(JobApplicationTrackerApplication.class, args);
+		SpringApplication.run(ContactTrackerApplication.class, args);
 	}
 
 }

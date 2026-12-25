@@ -1,4 +1,4 @@
-package io.github.laetichallant.jobtracker;
+package io.github.laetichallant.contacttracker;
 
 import org.springframework.boot.SpringApplication;
 
@@ -6,12 +6,12 @@ import org.springframework.boot.SpringApplication;
  * Development entry point: starts the application with the Testcontainers-backed
  * database, so the API can be run locally without installing PostgreSQL.
  *
- * <p>Run this class instead of {@link JobApplicationTrackerApplication} during development.
+ * <p>Run this class instead of {@link ContactTrackerApplication} during development.
  */
-public class TestJobApplicationTrackerApplication {
+public class TestContactTrackerApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.from(JobApplicationTrackerApplication::main)
+		SpringApplication.from(ContactTrackerApplication::main)
 				.with(TestcontainersConfiguration.class)
 				.run(args);
 	}
